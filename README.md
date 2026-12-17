@@ -4,8 +4,8 @@
 
 ## What I'm working on
 
-- **website and CMS tools**
-- **My own SEO and marketing tools**: internal tooling for keyword research and site audits.
+- **Website and CMS tools**: optimization and design aspects for front and back-end.
+- **My own SEO and marketing tools**: internal tooling for keyword research, backlinks, analysis and much more.
 
 ## Stack
 
